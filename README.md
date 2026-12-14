@@ -4,7 +4,7 @@
 > **A practical compliance checklist for organizations adopting AI tools securely**  
 > *Una lista di controllo pratica per le organizzazioni che adottano strumenti di IA in modo sicuro*
 
-*By Michelle Andrade | Cybersecurity Analyst & Content Creator*
+*By Michelle Andrade | GRC & Cybersecurity*
 
 ---
 
@@ -93,7 +93,7 @@ ai-compliance-checklist/
 ## 📖 Related Content | Contenuti Correlati
 
 - 📝 [Medium — @michelle.g.andrade83](https://medium.com/@michelle.g.andrade83)
-- 🔐 [Project 1: AI Security Tools Analysis](https://github.com/michellegandrade83/ai-security-tools-analysis)
+- 🔐 [Project 1: AI Security Tools Analysis](https://github.com/michellegandrade/ai-security-tools-analysis)
 
 ---
 
@@ -104,7 +104,7 @@ ai-compliance-checklist/
 **IT:** Content creator e analista di cybersecurity con esperienza in analisi dei dati, servizi finanziari e account management. Aperta a opportunità internazionali nei ruoli di analisi della sicurezza e governance/compliance.
 
 - 📝 [Medium](https://medium.com/@michelle.g.andrade83)
-- 💼 [LinkedIn](https://www.linkedin.com/in/michelle-andrade)
+- 💼 [LinkedIn](https://www.linkedin.com/in/michellegandrade/)
 
 ---
 
